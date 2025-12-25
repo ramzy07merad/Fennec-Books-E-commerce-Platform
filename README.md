@@ -13,6 +13,5 @@ Full-stack e-commerce web application developed with Laravel and React.js.
 - Frontend: React.js
 - Database: MySQL
 
-## Screenshots
-(Add screenshots here)
+
 
